@@ -1,0 +1,16 @@
+AnnouncementManagementSystem/node_modules
+AnnouncementManagementSystem/public/hot
+AnnouncementManagementSystem/public/storage
+AnnouncementManagementSystem/storage/*.key
+AnnouncementManagementSystem/vendor
+AnnouncementManagementSystem/.env
+AnnouncementManagementSystem/.env.*
+AnnouncementManagementSystem/tests
+AnnouncementManagementSystem/phpunit.xml
+*.docx
+*.pdf
+.git
+.gitignore
+diagrams
+screenshots
+generate_milestone_2_report.py
