@@ -3,6 +3,11 @@ set -e
 
 echo "==> Preparing Laravel for production..."
 
+# If running on Render, set APP_URL to RENDER_EXTERNAL_URL if not already set
+if [ -z "$APP_URL" ] && [ -n "$RENDER_EXTERNAL_URL" ]; then
+    export APP_URL="$RENDER_EXTERNAL_URL"
+fi
+
 # Storage link
 php artisan storage:link || true
 

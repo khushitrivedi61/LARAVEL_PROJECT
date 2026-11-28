@@ -21,11 +21,6 @@ services:
         fromDatabase:
           name: announcements-db
           property: connectionString
-      - key: APP_URL
-        fromService:
-          type: web
-          name: announcements-app
-          property: url
 
 databases:
   # Managed PostgreSQL Database (Free Tier)
